@@ -10,7 +10,7 @@ We build our hooks block based on the official documentation of the XRPL Hook [h
 Clone the Blockly2hook repository 
 
 ```bash
-git clone https://github.com/wshbair/blockly2hooks
+git clone https://github.com/HexNinja555/blockly2hooks
 ```
 
 Install required libraries
